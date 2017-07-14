@@ -1,0 +1,1 @@
+Follow these steps to install dependencies and build a project after it has been checked out from git.
