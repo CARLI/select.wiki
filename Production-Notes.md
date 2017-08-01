@@ -41,7 +41,7 @@ Log files are located in:
 * CouchDb: `/var/log/couchdb/`
 
 ## Common Tasks
-See [[Common database tasks||Common-database-tasks-and-troubleshooting]]
+See [Common database tasks](Common-database-tasks-and-troubleshooting.md)
 
 ## Backups
 
