@@ -48,3 +48,5 @@ See [Common database tasks](Common-database-tasks-and-troubleshooting.md)
 CouchDb keeps it's data in `/var/lib/couchdb`.  It can be snapshotted
 and later restored by simply copying the contents of that directory, but
 be careful to preserve the ownership of the files (they belong to couchdb).
+
+[[Test Page]]
