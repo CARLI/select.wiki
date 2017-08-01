@@ -30,9 +30,7 @@ The app is composed of:
 For convenience, a control script is installed as `/usr/local/bin/carlictl`.
 This controls all 3 services in parallel (carli-select, couchdb, nginx).
 
-A checked out copy of the source code exists in `/home/jenkins/carli-select/`.
-This is not required for production to run, but is there for convenience.
-It contains some utility scripts and documentation.
+A checked out version of the code contains some utility scripts (/bin) and documentation (/docs) in the root of the project.
 
 ## Log files
 
@@ -43,8 +41,7 @@ Log files are located in:
 * CouchDb: `/var/log/couchdb/`
 
 ## Common Tasks
-
-See [Common database tasks](Common-database-tasks.md)
+See [Common database tasks](../Common-database-tasks)
 
 ## Backups
 
